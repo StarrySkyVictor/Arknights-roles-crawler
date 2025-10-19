@@ -1,6 +1,6 @@
 # 🎯 明日方舟干员数据爬取脚本（Playwright版）
 
-本项目使用 [Playwright](https://playwright.dev/python/) 实现自动化爬取 [PRTS Wiki](https://prts.wiki/w/干员一览) 中的干员数据，并将结果保存为结构化数据（例如 Pandas DataFrame）。
+本项目使用 [Playwright](https://playwright.dev/python/) 实现自动化爬取 [PRTS Wiki](https://prts.wiki/w/干员一览) 中的干员数据，并将结果保存为结构化数据（例如 Pandas DataFrame），以六星干员为例。
 
 ---
 
